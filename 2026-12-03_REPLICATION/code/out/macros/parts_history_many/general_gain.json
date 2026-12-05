@@ -1,0 +1,14 @@
+{
+ "csGenGainFiveFirstFollow": "0.0000",
+ "csGenGainFiveFirstLead": "0.0750",
+ "csGenGainFiveFirstPair": "(1,3)",
+ "csGenGainFiveSecondFollow": "0.0583",
+ "csGenGainFiveSecondLead": "0.0167",
+ "csGenGainFiveSecondPair": "(2,4)",
+ "csGenGainSixFirstFollow": "0.0000",
+ "csGenGainSixFirstLead": "0.0986",
+ "csGenGainSixFirstPair": "(1,3)",
+ "csGenGainSixSecondFollow": "0.0514",
+ "csGenGainSixSecondLead": "0.0333",
+ "csGenGainSixSecondPair": "(2,4)"
+}

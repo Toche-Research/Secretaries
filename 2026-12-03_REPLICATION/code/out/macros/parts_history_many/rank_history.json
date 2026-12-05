@@ -1,0 +1,12 @@
+{
+ "csCoinOverMixedPct": "67",
+ "csRankReplyCheck": "0.2388",
+ "csRankReplyCheckLimit": "0.2388",
+ "csRankReplyCheckN": "300",
+ "csRankReplyGainPct": "47",
+ "csRankReplyN": "8000",
+ "csRankReplyNMin": "250",
+ "csRankReplyThreshold": "0.1220",
+ "csRankReplyValue": "0.179",
+ "csRankReplyValueMid": "0.179"
+}

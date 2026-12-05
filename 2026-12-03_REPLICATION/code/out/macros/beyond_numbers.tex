@@ -1,0 +1,23 @@
+%% Written by code/scripts/beyond_numbers.py. Do not edit: re-run the script.
+\newcommand{\csFlushGain}{0.0391}       % x*(ln y*)^2/2, the gain from declining a contested leader
+\newcommand{\csUnrLead}{0.2231}         % e^{-3/2}
+\newcommand{\csUnrFollow}{0.3679}       % 1/e
+\newcommand{\csUnrTotal}{0.5910}        % e^{-3/2} + e^{-1}
+\newcommand{\csUnrLeadLossPct}{39.3}    % 1 - e^{-1/2}, the earlier employer's loss against 1/e
+\newcommand{\csUnrEdgePct}{64.9}        % (1/e - e^{-3/2}) / e^{-3/2}
+\newcommand{\csCaseBsecond}{0.1839}     % 1/(2e), the later employer when he concedes
+\newcommand{\csEpsLimit}{1.9977}        % j eps_j at j = csEpsLimitJ, against the limit 2
+\newcommand{\csEpsLimitJ}{4000}
+\newcommand{\csPlannerPeak}{0.4533}     % the planner's total to four decimals from m = 4
+\newcommand{\csCoinOverMixed}{0.0820}   % csCoinPayoff - csMixedA
+\newcommand{\csCommitOverCoin}{0.0161}  % csJointCoin - csCoinPayoff
+\newcommand{\csCoinShareOfJointPct}{84} % share of the gain from the jointly optimal pair obtained with the public coin, per cent
+\newcommand{\csEdgeExact}{0.0862}       % e + 1/e - 3, the follower's edge exactly
+\newcommand{\csEdgeLimit}{22.2}         % the limit of 100 (Pi_m/Pi_1 - 1)
+\newcommand{\csUnrXiZero}{1.2350}       % the root xi_0 of e^{xi-1} + xi = 5/2
+\newcommand{\csUnrLzero}{0.2720}        % L_0 = 1 - sqrt(1 - 2(xi_0 - 1))
+\newcommand{\csUnrCzero}{0.7618}        % c_0 = exp(-L_0)
+\newcommand{\csUnrEgal}{0.2908}         % e^{-xi_0}, the common payoff at the end of the family
+\newcommand{\csUnrEqualsplit}{0.2955}   % (e^{-3/2} + 1/e)/2
+\newcommand{\csGeneralEqFour}{15}       % ordered pure equilibrium payoff pairs at n = 4
+\newcommand{\csGeneralSplitsFour}{6}    % ways the largest total 17/24 is divided at n = 4

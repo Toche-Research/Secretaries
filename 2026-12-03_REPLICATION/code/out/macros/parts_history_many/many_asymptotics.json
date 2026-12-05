@@ -1,0 +1,11 @@
+{
+ "csDurPerSuccessRatio": "1.2",
+ "csDurPerSuccessRatioM": "50",
+ "csEpsThreeSix": "0.374082",
+ "csFourLawAtHundred": "3.706",
+ "csFourLawAtTenThousand": "3.995",
+ "csFourLawAtThousand": "3.960",
+ "csWThreeSix": "0.392702",
+ "csWTwoSix": "0.407875",
+ "csWcondTwoSix": "0.367313"
+}
