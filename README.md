@@ -9,7 +9,7 @@ A record of what was sent. Nothing in this folder is edited after the day of the
 - Editor: Jose Blanchet (Editor-in-Chief; the letter is addressed to him)
 - Date of submission: 5 December 2026
 - Area: Game Theory
-- Manuscript number: not yet recorded
+- Manuscript number: MOR-2026-2106
 - Status: Under review.
 - Code: https://github.com/Toche-Research/Secretaries
 
