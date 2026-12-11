@@ -8,7 +8,7 @@
 | `code/LICENSE` | 1070 |  | `f351d45d2265b68292cff104a8e818f98046b2c3db9dc4c16e4bcea81c6b7b75` |
 | `code/LICENSES.md` | 1559 |  | `0a48c3cca7762ff7fe64bdb6b2628eb9f831807588adba2e1c70ef2ae91a4d9e` |
 | `code/README.md` | 339 |  | `9bf216f24a21f6a1c13381062d9a224c7ba21f116ed162fa4420b1fce4a4bbd3` |
-| `code/figstyle.py` | 8669 |  | `66a6f3662a09ff662fd9c32e3efcad5181f7b0a5753f69a6c7c0185685be44d8` |
+| `code/figstyle.py` | 8419 |  | `ebad04ab12498ba340226f0778a6afb9d3aa7db7b16852218e577785a1a6be65` |
 | `code/out/figures/fig_best_reply.pdf` | 73365 | 1 | `011d356e99224f6b00347dc4bb808790e122302ea6c725c78f177729152956bb` |
 | `code/out/figures/fig_best_response.pdf` | 73365 | 1 | `011d356e99224f6b00347dc4bb808790e122302ea6c725c78f177729152956bb` |
 | `code/out/figures/fig_finite_n.pdf` | 89875 | 1 | `90a326ba01597974db34269fe8f777ba639fa3166edd04f71dbec4caa6fb334c` |
